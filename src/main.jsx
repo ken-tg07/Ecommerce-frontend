@@ -1,0 +1,15 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import { BrowserRouter } from "react-router-dom"
+import './Home.css'
+import App from './App.jsx'
+import Home from './Home.jsx'
+import About from './About.jsx'
+import Products from './Products.jsx'
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+  <BrowserRouter>
+    <App />
+  </BrowserRouter>
+  </StrictMode>,
+)
